@@ -28,3 +28,4 @@ In February of 1981, a BASIC program written by Lee J. Chapel appeared in the *C
  - Certain creatures can no longer be targeted by certain spells.
  - Certain creatures are immune to bribing.
  - When you leave an inn, you exit the way you came in.
+ - Although functionality for moving more than one space at a time is removed, you can navigate using the NumPad by entering the number instead of the letter(s) for the direction.
