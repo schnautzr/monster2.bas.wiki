@@ -48,7 +48,7 @@ This game was very popular at my dorm at the University of Wisconsin in Madison.
 #### Possible Changes
 A few of the major changes for use on other systems would be the random number generators which occur throughout the program and lines in which `PRINTCHR$(3);CHR$(8) ` occurs, this being the command for clearing the screen and homing the cursor on my system. Also, if you don't have graphics you will want to leave out lines `1400` to `1487` and take out the `GOSUB1400` from line `1210`. If you do have graphics you'll have to change the `POKE` statements in lines `1400` and `1487` to suit your machine. The starting address for the display on my system is `BC00` (48128), so you will probably have to subtract 48128 from all the `POKE`s and add whatever your start address is.
 
-### Cast of Characters
+#### Cast of Characters
 The following is a description of each monster, giving its combat strength and telling something about the tales and myths surrounding it.
 
 Goblin (5) -- A mischievous little sprite only about a yard in height. Rather ugly, uses coarse and uncouth language, is generally evil and malicious; all in all, a rather unpleasant little fellow. Even though they're little they can be very vicious, and more than one warrior has been killed underestimating them.
