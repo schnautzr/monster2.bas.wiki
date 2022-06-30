@@ -55,10 +55,27 @@ Goblin (5) -- A mischievous little sprite only about a yard in height. Rather ug
 
 Minotaur (10) -- From Greek mythology, a monster with the head of a bull and the body of a man. Minos, king of Crete, received a bull from Poseidon, god of the sea, which he refused to sacrifice to the god. Poseidon inspired an unnatural love for the bull in Pasiphae, Minos' wife, and the minotaur resulted from the union. Minos enclosed the creature in a labyrinth constructed in the city of Knossos, and fed it seven young men and women (whom Athens had to pay as tribute to Crete) every few years. The original minotaur was eventually slain by the Athenian hero Theseus.
 
+Cyclops (20) -- Also from Greek mythology, a member of a race of one-eyed giants. According to Homer, the cyclopses were shepherds living on an island in the western area. The best known of these was Polyphemus who had his eye poked out by the hero, Odysseus. According to Hesiod, the cyclopses were three of the children of Uranus and Gaea. They forged the thunderbolt for Zeus, king of the gods, and became the assistants of Hephaestus, god of the forge.
 
+Zombie (30) -- From legends in the West Indies, a corpse which has been reanimated. A rather unpleasant person to meet, he generally smells of rot and decay. He often has rotting pieces of himself falling off his body, yet never seems to fall apart completely. He is difficult to kill, since he is already dead. A person has to chop him into tiny pieces and then get away before the monster can pull himself back together.
+
+Giant (40) -- Appears in the mythology of almost all nations, huge beings of terrible aspect. In the Greek myths the giants are said to live in volcanic regions where they were banished after an unsuccessful war against the gods. Some giants are peaceful, but others, like the ones in the forest, would think nothing of having you or anyone else for a snack.
+
+Harpy (50) -- From Greek mythology, disgusting women with the wings and lower body of a bird, generally a bird of prey. They stole and befouled the food of blind Phineus as punishment from the gods. Phineus nearly died before Jason and the Argonauts arrived while sailing in search of the Golden Fleece. Two of the Argonauts, Zetes and Calais, drove the harpies away and were then told by one of the gods that the harpies would bother Phineus no more. The harpies continued their disgusting practices elsewhere.
+
+Griffin (60) -- From Eastern mythology, a creature usually represented as having the head, beak, and wings of an eagle, and the body and legs of a lion. It builds its nest of gold, making it very tempting to hunters and forcing the griffin to keep vigilant guard. It instinctively knows where buried treasure is hidden and does its best to keep any plunderers at a distance.
+
+Chimera (70) -- From Greek mythology, a monster with the foreparts of a lion, the rearparts of a goat with a goat's head in the middle of its back, and with a serpent for a tail. The original chimera was slain by Bellerophon, who was riding on Pegasus, the winged horse. Ironically, Pegasus was a distant relative of the chimera.
+
+Dragon (80) -- Found in many of the world's mythologies, a reptilic monster resembling a giant lizard and usually represented as having wings, huge claws, and a fiery breath. In some places the dragon is considered to be a peaceful creature, notably in Japan and China, where it is regarded as a symbol of good fortune. However, the dragons in the forest are of the other sort; they will kill and eat you if you let them, and they take very unkindly to anyone trying to steal their treasure.
+
+Wyvern (90) -- A distant relative of the dragon, this is a fabulous two-legged creature, with wings and the head of a dragon on a basilisk's body. Although he cannot kill you with one glance like the basilisk, he is still a very unpleasant creature to meet.
+
+Basilisk (100) -- The worst of all eleven monsters, his deadly glare kills anyone who gazes upon his face. From Greek mythology, the basilisk was called the king of serpents, being endowed with a scaly crest upon his head like a crown. This monster was supposedly produced from the egg of a cock hatched under toads or serpents. The weasel, the only animal which can withstand the basilisk's glare, often fought it to the death. Humans must use a mirror if they wish to be assured of victory over a basilisk, for the mirror will reflect the creature's gaze back upon it and kill it. This monster is not to be confused with the basilisk of South America, a harmless lizard with the ability to run across water.
 
 ![Friar John](https://4.bp.blogspot.com/-a-OleFfIdZ4/VkCspk0516I/AAAAAAABfE4/nwBJg-_jEb8/s1600/13.jpg)
 
+#### Sample Run
 <PRE>    -TTTTTTTTT
     T-T-TTTTTT    COMBAT STRENGTH-       1914
     TTT-0TTTTT    TREASURE TOTAL-        0
